@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "My Cycle",
+    "slug": "my-cycle",
+    "scheme": "mycycle",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "plugins": [
+      "expo-router",
+      [
+        "expo-sqlite",
+        {
+          "useSQLCipher": true
+        }
+      ],
+      [
+        "expo-secure-store",
+        {
+          "configureAndroidBackup": true
+        }
+      ]
+    ],
+    "android": {
+      "package": "com.riyakulkarni.mycycle",
+      "permissions": []
+    }
+  }
+}
